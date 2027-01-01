@@ -8,7 +8,7 @@ Gosto de acompanhar o caminho inteiro de uma ideia. Entender o problema com quem
 
 ## Projetos que compartilho
 
-- **Plano de Carreira 2027** — Uma skill em português que ajuda profissionais de Produto e Design a escolher uma direção e montar um plano de 30, 60 e 90 dias. [Ver a skill e baixar](https://github.com/tiagopeha/plano-de-carreira-2027)
+- **Plano de Carreira 2027** — Uma skill em português que ajuda profissionais de Produto e Design a escolher uma direção e montar um plano de 30, 60 e 90 dias. [Ver a skill e baixar](https://github.com/tiagonpenha/plano-de-carreira-2027)
 - **Entre o Design e o Código** — Uma série de conversas com quem constrói na fronteira entre Design, Engenharia e IA. [Conhecer a série](https://designecodigo.com.br/)
 - **Próximo Passo** — Criei uma mentoria gratuita para pessoas pretas de Produto e Design pensarem juntas sobre transições, crescimento e uso de IA no trabalho. [Como nasceu o projeto](https://pt.linkedin.com/posts/tiagonpenha_mentoria-pessoaspretas-productdesign-activity-7526089164212236289-riUi)
 
